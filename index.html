@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The AI Operator — Tactical AI for Professionals Who Ship</title>
+    <style>
+        :root {
+            --bg: #0a0a0a;
+            --surface: #141414;
+            --text: #e5e5e5;
+            --muted: #888;
+            --accent: #f5f5f5;
+            --accent-inverse: #0a0a0a;
+            --border: #222;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+        header { padding: 48px 0 32px; border-bottom: 1px solid var(--border); }
+        .badge {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted);
+            border: 1px solid var(--border);
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 42px;
+            line-height: 1.15;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 16px;
+        }
+        .subhead {
+            font-size: 20px;
+            color: var(--muted);
+            max-width: 540px;
+        }
+        .cta-section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 32px;
+            margin: 40px 0;
+        }
+        .cta-section h2 {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+        .cta-section p {
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+        form { display: flex; gap: 10px; flex-wrap: wrap; }
+        input[type="email"] {
+            flex: 1;
+            min-width: 220px;
+            padding: 14px 16px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            font-size: 16px;
+        }
+        button {
+            padding: 14px 24px;
+            border-radius: 8px;
+            border: none;
+            background: var(--accent);
+            color: var(--accent-inverse);
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        button:hover { opacity: 0.9; }
+        .small { font-size: 12px; color: var(--muted); margin-top: 12px; }
+        section { padding: 40px 0; border-bottom: 1px solid var(--border); }
+        h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+        .proof-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+        .proof-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 24px;
+        }
+        .proof-card strong {
+            display: block;
+            font-size: 24px;
+            margin-bottom: 6px;
+        }
+        .proof-card span {
+            font-size: 14px;
+            color: var(--muted);
+        }
+        ul { list-style: none; }
+        ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+        }
+        ul li:before { content: "→"; color: var(--muted); }
+        ul li:last-child { border-bottom: none; }
+        footer { padding: 40px 0; text-align: center; color: var(--muted); font-size: 14px; }
+        a { color: var(--text); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="badge">Weekly Newsletter</div>
+            <h1>The AI Operator: Tactical AI for Professionals Who Ship</h1>
+            <p class="subhead">Weekly tactics, tools, and playbooks from an AI Platform Architect who builds systems that build revenue.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="cta-section">
+            <h2>Join 300+ operators building with AI</h2>
+            <p>One tactical issue every Tuesday. No fluff. No hype. Just automations that save hours and drive revenue.</p>
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <input type="email" name="email" placeholder="you@company.com" required>
+                <button type="submit">Subscribe Free</button>
+            </form>
+            <p class="small">Get "The AI Operator's Toolkit" — 10 automations, prompt library, and experiment tracker — immediately upon subscribing.</p>
+        </div>
+
+        <section>
+            <h3>What You Get</h3>
+            <ul>
+                <li>Real automation architectures with code, prompts, and stack costs</li>
+                <li>Playbooks from products I've shipped to revenue in 90 days</li>
+                <li>Tool reviews tested in production, not sponsored</li>
+                <li>War stories from fractional CTO engagements and agent builds</li>
+                <li>Access to the toolkit: prompts, templates, and Notion schemas I use daily</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Social Proof</h3>
+            <div class="proof-grid">
+                <div class="proof-card">
+                    <strong>12 min</strong>
+                    <span>Average RFP response time down from 4 hours using ProposalForge</span>
+                </div>
+                <div class="proof-card">
+                    <strong>$4.2K MRR</strong>
+                    <span>AI product revenue within 120 days of first prototype</span>
+                </div>
+                <div class="proof-card">
+                    <strong>17 apps/wk</strong>
+                    <span>Job applications submitted autonomously by my agent pipeline</span>
+                </div>
+                <div class="proof-card">
+                    <strong>0% churn</strong>
+                    <span>First 90 days of paid beta for my latest AI product</span>
+                </div>
+                <div class="proof-card">
+                    <strong>MCP servers</strong>
+                    <span>Built production-grade agentic systems including substack-auto, yt-pipeline, linkedin-auto</span>
+                </div>
+                <div class="proof-card">
+                    <strong>$86/mo</strong>
+                    <span>Total stack cost for the proposal automation saving 8-12 hours weekly</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>Who This Is For</h3>
+            <ul>
+                <li>Fractional CTOs and tech consultants who bill by the hour</li>
+                <li>Solo operators running productized services</li>
+                <li>Founders building AI-native products on tight budgets</li>
+                <li>Engineering leads who want to ship internal tools fast</li>
+                <li>Anyone tired of AI hype and ready for AI execution</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>The Toolkit (Free for Subscribers)</h3>
+            <ul>
+                <li>10 AI automations with exact tool names and monthly costs</li>
+                <li>Notion/Airtable template for tracking AI experiments and ROI</li>
+                <li>Prompt library: proposals, job apps, outreach, content, exec summaries</li>
+                <li>n8n workflow JSON for the inbound qualifier bot</li>
+                <li>My Airtable schema for proposal knowledge management</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Sam Meyer. Built with agents, shipped by humans.</p>
+            <p><a href="https://lifessparx.substack.com">Substack</a> · <a href="https://www.linkedin.com/in/sam-meyer">LinkedIn</a> · <a href="https://www.youtube.com/@lifessparx">YouTube</a></p>
+        </div>
+    </footer>
+</body>
+</html>
